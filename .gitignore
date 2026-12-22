@@ -1,0 +1,16 @@
+# Environment — rebuilt from pyproject.toml/uv.lock, never committed
+.venv/
+
+# Python runtime clutter
+__pycache__/
+*.pyc
+
+# Jupyter clutter
+.ipynb_checkpoints/
+
+# OS clutter
+.DS_Store
+Thumbs.db
+
+# Results and large outputs (regenerate, don't version)
+results/
